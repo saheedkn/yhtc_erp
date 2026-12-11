@@ -264,3 +264,15 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# YHTC Item Ledger
+after_install = "yhtc_erp.install.create_item_ledger_fields"
+after_migrate = "yhtc_erp.install.create_item_ledger_fields"
+doctype_js = {
+    "Item": "public/js/item_ledger.js",
+    "Customer": "public/js/party_ledger.js",
+    "Supplier": "public/js/party_ledger.js",
+    "Employee": "public/js/party_ledger.js",
+    "Shareholder": "public/js/party_ledger.js"
+}
+doctype_js["Item Cost Correction"] = "public/js/item_cost_correction.js"
